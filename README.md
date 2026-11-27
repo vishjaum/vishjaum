@@ -17,13 +17,13 @@ Here are some ideas to get you started:
 -->
 
 <!--
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=1E90FF&height=120&section=header"/> 
+<img width=100% src="https://vishjaum.github.io"/> 
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1E90FF&size=35&center=true&vCenter=true&width=1000&lin es=HELLO,+My+name+is+Úrsula+Fernanda;I'm+26+years+old;I'm+from+Brazil;Data+Scientist;Be+Welcome!+:%29)](htt ps://git.io/typing-svg) ### Main skills: ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp; ![SQL](https://img.shields.io/badge/-SQL-0D1117?style=for-the-badge&logo=sql&labelColor=0D1117)&nbsp;
+[![Typing SVG](https://vishjaum.github.io es=HELLO,+My+name+is+Úrsula+Fernanda;I'm+26+years+old;I'm+from+Brazil;Data+Scientist;Be+Welcome!+:%29)](htt ps://git.io/typing-svg) ### Main skills: ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp; ![SQL](https://img.shields.io/badge/-SQL-0D1117?style=for-the-badge&logo=sql&labelColor=0D1117)&nbsp;
 -->
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:ee1100,100:eb8107&height=120&section=header"/>
+<img width=100% src="https://vishjaum.github.io,100:eb8107&height=120&section=header"/>
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=eb8107&size=35&center=true&vCenter=true&width=1000&lines=Hey+there!;+I'm+André+Santos;I'm+a+brazilian+Data+Scientist;Be+Welcome!+:%29)
+![Typing SVG](https://vishjaum.github.io+there!;+I'm+André+Santos;I'm+a+brazilian+Data+Scientist;Be+Welcome!+:%29)
 
 
 ## **Main Skills**
